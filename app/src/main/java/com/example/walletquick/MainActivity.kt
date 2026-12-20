@@ -369,7 +369,7 @@ class MainActivity : Activity() {
             setTextColor(ink)
             setHintTextColor(Color.rgb(148, 161, 172))
             inputType = type
-            singleLine = true
+            setSingleLine(true)
             gravity = Gravity.CENTER_VERTICAL or Gravity.RIGHT
             textDirection = View.TEXT_DIRECTION_LOCALE
             setPadding(dp(14), 0, dp(14), 0)
